@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "es2020"
+  },
+  "include": ["scene.js", "level.js", "game-ui.js", "sketch.js"],
+  "exclude": ["vendor"]
+}
